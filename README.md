@@ -22,8 +22,8 @@
 ## 关于我
 
 - 坐标浙江杭州，GitHub 昵称 **BeStone**。
-- **大一新生**，就读于 {{学校 / 专业}}。
-- 主要在做本地优先的桌面小工具 [StepLens](https://github.com/Be-a-Stone/steplens)，同时在系统学习 Go、C / C++、Java 与 Python。
+- **大一新生**，就读于浙江经贸 · 软件技术专业。
+- 主要在做本地优先的桌面小工具 [StepLens](https://github.com/Be-a-Stone/steplens)，同时在系统学习 Go、C / C++、Java 与 Rust。
 - 把学习记录和个人项目都放在 GitHub 上，持续更新；欢迎提 Issue 或 PR 交流。
 
 ## 技术栈
@@ -115,4 +115,3 @@ StepLens 是一个**录制真实操作、自动高亮控件并生成分步图文
 
 - **GitHub**：[@Be-a-Stone](https://github.com/Be-a-Stone)
 - **Email**：[19243004532@163.com](mailto:19243004532@163.com)
-- **博客 / 社交账号**：{{待补充；补充后把顶部对应徽章的注释取消}}
